@@ -1,0 +1,1 @@
+{ "name": "staleward-ci-guard", "version": "0.1.0", "description": "Checks GitHub Actions workflows for security mistakes and wasteful CI settings. No dependencies, no network.", "bin": {"staleward-ci-guard": "guard.js"}, "scripts": {"test": "node test.js"}, "license": "MIT" }
