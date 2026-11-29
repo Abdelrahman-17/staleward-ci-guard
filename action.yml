@@ -1,5 +1,5 @@
 name: 'Staleward CI Guard'
-description: 'Checks GitHub Actions workflows for common security mistakes and wasteful CI settings, with plain fix suggestions. No network calls, no dependencies.'
+description: 'Checks GitHub Actions workflows for security mistakes and wasteful CI settings, with plain fix tips.'
 author: 'Abdelrahman-17'
 inputs:
   path:
