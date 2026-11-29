@@ -6,6 +6,8 @@ A small check for GitHub Actions workflow files. It finds common security mistak
 - No network calls. Nothing leaves your machine or runner.
 - No LLM. Same input, same output.
 
+Listed on GitHub Marketplace: https://github.com/marketplace/actions/staleward-ci-guard
+
 ## Run it
 
     node guard.js .github/workflows
